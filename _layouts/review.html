@@ -12,6 +12,7 @@ layout: default
       <h1>{{ page.book_title | default: page.title }}</h1>
       <dl class="facts">
         {% if page.book_author %}<dt>Author</dt><dd>{{ page.book_author }}</dd>{% endif %}
+        {% if page.contributors %}<dt>Contributors</dt><dd>{{ page.contributors | join: ", " }}</dd>{% endif %}
         {% if page.translator %}<dt>Translator</dt><dd>{{ page.translator }}</dd>{% endif %}
         {% if page.publisher %}<dt>Publisher</dt><dd>{{ page.publisher }}</dd>{% endif %}
         {% if page.pub_date %}<dt>Out</dt><dd>{{ page.pub_date | date: "%B %-d, %Y" }}</dd>{% endif %}

@@ -8,6 +8,7 @@ title: "Review: The Book Title"
 book_title: "The Book Title"
 book_author: "Author Name"
 translator: "Translator Name"      # only for translated books (optional)
+# contributors: [Name One, Name Two]  # for anthologies, instead of book_author (optional)
 publisher: "Publisher Name"
 pub_date: 2027-01-15            # when the book comes out
 rating: 4                       # 1 to 5, halves like 3.5 are fine
