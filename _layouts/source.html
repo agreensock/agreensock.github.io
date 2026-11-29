@@ -7,7 +7,9 @@ layout: default
   <p>{{ src.blurb }}</p>
 </section>
 
-{% assign list = site.posts | where_exp: "p", "p.source == page.source_key or p.also_source == page.source_key" %}
+{% assign main_list = site.posts | where: "source", page.source_key %}
+{% assign also_list = site.posts | where: "also_source", page.source_key %}
+{% assign list = main_list | concat: also_list | sort: "date" | reverse %}
 {% if list.size == 0 %}
   <p class="empty-state">No {{ src.label }} reviews yet, but they're on the way! ✨</p>
 {% else %}
