@@ -1,0 +1,14 @@
+{% assign b = include.book %}
+<div class="mini">
+  {% if b.review %}<a href="{{ b.review | relative_url }}">{% endif %}
+  {% if b.cover %}
+    <img class="cover" src="{{ b.cover | relative_url }}" alt="Cover of {{ b.title }}" loading="lazy">
+  {% else %}
+    <div class="cover placeholder"><span>{{ b.title }}</span></div>
+  {% endif %}
+  {% if b.review %}</a>{% endif %}
+  <p class="mini-title">{{ b.title }}</p>
+  {% if b.author %}<p class="by">by {{ b.author }}</p>{% endif %}
+  {% if b.progress %}<div class="progress" title="{{ b.progress }}% read"><span style="width: {{ b.progress }}%"></span></div><p class="by">{{ b.progress }}% through</p>{% endif %}
+  {% if b.note %}<p class="note">{{ b.note }}</p>{% endif %}
+</div>

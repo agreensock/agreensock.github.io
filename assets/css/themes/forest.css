@@ -1,0 +1,28 @@
+/* Forest Library: deep green and gold, classic bookish serif */
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Source+Sans+3:wght@400;600;700&display=swap");
+:root {
+  --bg: #efe6d2;
+  --paper: #fbf7ee;
+  --ink: #3b2a1d;
+  --muted: #76624d;
+  --header-1: #1f3d2a;
+  --header-2: #33603f;
+  --header-ink: #f3e3b5;
+  --link: #2e6140;
+  --heading-accent: #7a4f2a;
+  --star: #c49a2c;
+  --star-empty: #e2d6bf;
+  --cover-1: #cdb68b;
+  --cover-2: #8fae8a;
+  --tint-1: #f5e9c4;
+  --tint-2: #e2ecdb;
+  --badge-netgalley: #cfe0c5;
+  --badge-librarything: #efd998;
+  --badge-storygraph: #dfc9ad;
+  --hero-border: #c49a2c;
+  --font-head: "Playfair Display", Georgia, serif;
+  --font-body: "Source Sans 3", system-ui, sans-serif;
+  --head-weight: 800;
+  --radius: 10px;
+  --shadow-rgb: 59, 42, 29;
+}

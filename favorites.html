@@ -1,0 +1,27 @@
+---
+layout: default
+title: Favorites
+permalink: /favorites/
+---
+<section class="hero hero-fave">
+  <h1>My favorite reads 💖</h1>
+  <p>The books I can't stop recommending to everyone I meet.</p>
+</section>
+
+{% assign faves = site.posts | where: "favorite", true %}
+{% if faves.size > 0 %}
+<div class="grid">
+  {% for post in faves %}
+    {% include review-card.html post=post %}
+  {% endfor %}
+</div>
+{% endif %}
+
+{% if site.data.favorites.size > 0 %}
+<h2>More all-time favorites</h2>
+<div class="shelf">
+  {% for book in site.data.favorites %}
+    {% include book-mini.html book=book %}
+  {% endfor %}
+</div>
+{% endif %}

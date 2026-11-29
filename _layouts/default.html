@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  {% feed_meta %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  {% assign design = site.design | default: "cabin" %}
+  <link rel="stylesheet" href="{{ '/assets/css/themes/' | append: design | append: '.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/backgrounds.css' | relative_url }}">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+</head>
+<body class="bg-{{ site.background | default: 'plain' }}">
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-title" href="{{ '/' | relative_url }}">📚 {{ site.title }}</a>
+      <nav>
+        <a href="{{ '/' | relative_url }}">Home</a>
+        <a href="{{ '/netgalley/' | relative_url }}">NetGalley</a>
+        <a href="{{ '/librarything/' | relative_url }}">LibraryThing</a>
+        <a href="{{ '/storygraph/' | relative_url }}">StoryGraph</a>
+        <a href="{{ '/favorites/' | relative_url }}">Favorites</a>
+        <a href="{{ '/about/' | relative_url }}">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>{{ site.title }} · made by {{ site.author }} with love and too much tea ☕</p>
+      <p><a href="{{ '/ratings/' | relative_url }}">Reviews by rating</a> · <a href="{{ '/feed.xml' | relative_url }}">RSS</a></p>
+      <p class="links">
+        {% if site.netgalley_url != "" %}<a href="{{ site.netgalley_url }}">NetGalley</a>{% endif %}
+        {% if site.librarything_url != "" %}<a href="{{ site.librarything_url }}">LibraryThing</a>{% endif %}
+        {% if site.storygraph_url != "" %}<a href="{{ site.storygraph_url }}">StoryGraph</a>{% endif %}
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

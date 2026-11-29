@@ -1,0 +1,19 @@
+---
+layout: default
+---
+{% assign src = site.sources[page.source_key] %}
+<section class="hero hero-{{ src.slug }}">
+  <h1>{{ src.label }} reviews</h1>
+  <p>{{ src.blurb }}</p>
+</section>
+
+{% assign list = site.posts | where: "source", page.source_key %}
+{% if list.size == 0 %}
+  <p class="empty-state">No {{ src.label }} reviews yet, but they're on the way! ✨</p>
+{% else %}
+<div class="grid">
+  {% for post in list %}
+    {% include review-card.html post=post %}
+  {% endfor %}
+</div>
+{% endif %}

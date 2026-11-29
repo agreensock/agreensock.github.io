@@ -1,0 +1,21 @@
+---
+layout: default
+title: Reviews by rating
+permalink: /ratings/
+---
+<h1>Reviews by rating</h1>
+<p>From "I couldn't put it down" all the way to "not for me, but maybe for you."</p>
+
+{% assign sorted = site.posts | sort: "rating" | reverse %}
+{% assign current = nil %}
+{% for post in sorted %}
+  {% assign whole = post.rating | default: 0 | floor %}
+  {% if whole != current %}
+    {% unless forloop.first %}</div>{% endunless %}
+    <h2 class="rating-heading">{% include stars.html rating=whole %}</h2>
+    <div class="grid">
+    {% assign current = whole %}
+  {% endif %}
+  {% include review-card.html post=post %}
+  {% if forloop.last %}</div>{% endif %}
+{% endfor %}

@@ -1,0 +1,43 @@
+---
+layout: default
+---
+<article class="review">
+  <div class="review-head">
+    {% if page.cover %}
+      <img class="cover big" src="{{ page.cover | relative_url }}" alt="Cover of {{ page.book_title | default: page.title }}">
+    {% else %}
+      <div class="cover big placeholder"><span>{{ page.book_title | default: page.title }}</span></div>
+    {% endif %}
+    <div>
+      <h1>{{ page.title }}</h1>
+      <dl class="facts">
+        {% if page.book_title %}<dt>Book</dt><dd>{{ page.book_title }}</dd>{% endif %}
+        {% if page.book_author %}<dt>Author</dt><dd>{{ page.book_author }}</dd>{% endif %}
+        {% if page.publisher %}<dt>Publisher</dt><dd>{{ page.publisher }}</dd>{% endif %}
+        {% if page.pub_date %}<dt>Out</dt><dd>{{ page.pub_date | date: "%B %-d, %Y" }}</dd>{% endif %}
+        {% if page.genres %}<dt>Genre</dt><dd>{{ page.genres | join: ", " }}</dd>{% endif %}
+        <dt>My rating</dt><dd>{% include stars.html rating=page.rating %}{% if page.favorite %} 💖 <em>a favorite!</em>{% endif %}</dd>
+        {% if page.source %}<dt>Found via</dt><dd>{% include source-badge.html source=page.source %}</dd>{% endif %}
+      </dl>
+      <p class="reviewed-on">Reviewed {{ page.date | date: "%B %-d, %Y" }}</p>
+    </div>
+  </div>
+
+  {% if page.tldr %}
+  <aside class="tldr"><strong>In a nutshell:</strong> {{ page.tldr }}</aside>
+  {% endif %}
+
+  <div class="review-body">
+    {{ content }}
+  </div>
+
+  {% assign src = site.sources[page.source] %}
+  {% if src.arc %}
+  <p class="disclosure">
+    🎁 Thank you to {% if page.publisher %}{{ page.publisher }} and {% endif %}{{ src.label }}
+    for an advance reader copy of this book. All opinions are my own!
+  </p>
+  {% endif %}
+
+  <p class="back"><a href="{{ '/' | relative_url }}">← Back to all reviews</a></p>
+</article>

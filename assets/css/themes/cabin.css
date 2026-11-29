@@ -1,0 +1,28 @@
+/* Cozy Cabin: warm brown with gold and green accents, soft rounded fonts */
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito:wght@400;700&display=swap");
+:root {
+  --bg: #f3e9d6;
+  --paper: #fffaf1;
+  --ink: #3e2a1b;
+  --muted: #7d6650;
+  --header-1: #5b3a22;
+  --header-2: #7a5230;
+  --header-ink: #f6d77a;
+  --link: #4d7c3f;
+  --heading-accent: #4d7c3f;
+  --star: #d9a520;
+  --star-empty: #e8dcc6;
+  --cover-1: #e3cfa5;
+  --cover-2: #b7c99a;
+  --tint-1: #faebc0;
+  --tint-2: #e5eedb;
+  --badge-netgalley: #d3e4c4;
+  --badge-librarything: #f5df9e;
+  --badge-storygraph: #e6d2b8;
+  --hero-border: #4d7c3f;
+  --font-head: "Fraunces", Georgia, serif;
+  --font-body: "Nunito", system-ui, sans-serif;
+  --head-weight: 800;
+  --radius: 16px;
+  --shadow-rgb: 62, 42, 27;
+}

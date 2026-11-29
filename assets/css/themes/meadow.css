@@ -1,0 +1,28 @@
+/* Golden Meadow: sunny gold header, sage green and tan, airy and friendly */
+@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Quicksand:wght@400;600;700&display=swap");
+:root {
+  --bg: #f8f1e0;
+  --paper: #fffdf6;
+  --ink: #3b2a1d;
+  --muted: #7a6a55;
+  --header-1: #c99a2e;
+  --header-2: #e0bb55;
+  --header-ink: #3b2a1d;
+  --link: #5d7f3e;
+  --heading-accent: #8b5e34;
+  --star: #c9962a;
+  --star-empty: #ece2cc;
+  --cover-1: #ead8a8;
+  --cover-2: #c5d6a8;
+  --tint-1: #fbefcb;
+  --tint-2: #eaf1df;
+  --badge-netgalley: #d6e5c4;
+  --badge-librarything: #f6e3a8;
+  --badge-storygraph: #ead9c2;
+  --hero-border: #7f9f5a;
+  --font-head: "DM Serif Display", Georgia, serif;
+  --font-body: "Quicksand", system-ui, sans-serif;
+  --head-weight: 400;
+  --radius: 22px;
+  --shadow-rgb: 90, 70, 30;
+}

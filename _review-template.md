@@ -1,0 +1,33 @@
+---
+# 1. Copy this file into the _posts folder.
+# 2. Rename it like: 2026-12-01-the-book-title.md  (date first, then the title with dashes)
+# 3. Fill in the bits below and write your review under the last line of dashes.
+#    Anything you don't know yet, just delete that line.
+
+title: "Review: The Book Title"
+book_title: "The Book Title"
+book_author: "Author Name"
+publisher: "Publisher Name"
+pub_date: 2027-01-15            # when the book comes out
+rating: 4                       # 1 to 5, halves like 3.5 are fine
+source: NetGalley               # NetGalley, LibraryThing or StoryGraph
+favorite: false                 # true puts it on your Favorites page
+genres: [Fantasy, Romance]
+cover: /assets/covers/the-book-title.jpg   # put the image in assets/covers/
+tldr: "One cheerful sentence about the book."
+---
+
+Write the start of your review here. The first paragraph shows up as the
+preview on the home page, so make it a good hook!
+
+## What I loved
+
+- ...
+
+## What could have been better
+
+- ...
+
+## Who should read this
+
+...

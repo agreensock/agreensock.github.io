@@ -1,0 +1,58 @@
+title: agreensock
+tagline: Ainsley's cozy, cheerful book reviews
+description: >-
+  Ainsley's honest, happy little book reviews: NetGalley ARCs,
+  LibraryThing Early Reviewers picks, and everything else from StoryGraph.
+author: Ainsley
+url: "https://agreensock.github.io"
+baseurl: ""
+
+# Where to find me (leave blank to hide)
+netgalley_url: ""   # needs your public profile link; netgalley.com/member/profile only works when logged in
+librarything_url: "https://www.librarything.com/profile/greensocks"
+storygraph_url: "https://app.thestorygraph.com/profile/agreensock"
+
+# Look of the site. Pick one: forest, cabin or meadow
+design: forest
+# Background: pines, leaves, woods or plain
+background: pines
+
+markdown: kramdown
+permalink: /reviews/:year/:title/
+timezone: America/New_York
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: review
+
+# Review sources. "arc: true" adds the thank-you note for the free early copy.
+# The key is what you type for "source:" in a review.
+sources:
+  NetGalley:
+    label: NetGalley
+    slug: netgalley
+    arc: true
+    blurb: Advance reader copies I requested on NetGalley.
+  LibraryThing:
+    label: LibraryThing Early Reviewers
+    slug: librarything
+    arc: true
+    blurb: Books I won through the LibraryThing Early Reviewers program.
+  StoryGraph:
+    label: StoryGraph
+    slug: storygraph
+    arc: false
+    blurb: Everything else I've read and logged on StoryGraph.
+
+exclude:
+  - README.md
+  - _review-template.md
+  - Gemfile
+  - Gemfile.lock
