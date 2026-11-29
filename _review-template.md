@@ -12,6 +12,9 @@ pub_date: 2027-01-15            # when the book comes out
 rating: 4                       # 1 to 5, halves like 3.5 are fine
 source: NetGalley               # NetGalley, LibraryThing or StoryGraph
 favorite: false                 # true puts it on your Favorites page
+started: 2026-12-01             # day you started reading (optional)
+finished: 2026-12-05            # day you finished (optional)
+copy: "Library copy"            # e.g. Library copy, ARC, My own copy (optional)
 genres: [Fantasy, Romance]
 cover: /assets/covers/the-book-title.jpg   # put the image in assets/covers/
 tldr: "One cheerful sentence about the book."
