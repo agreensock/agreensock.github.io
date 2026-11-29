@@ -6,9 +6,9 @@ permalink: /ratings/
 <h1>reviews by rating</h1>
 <p>From "I couldn't put it down" all the way to "not for me, but maybe for you."</p>
 
-{% assign sorted = site.posts | sort: "rating" | reverse %}
+{% assign rated = site.posts | where_exp: "p", "p.dnf != true" | sort: "rating" | reverse %}
 {% assign current = nil %}
-{% for post in sorted %}
+{% for post in rated %}
   {% assign whole = post.rating | default: 0 | floor %}
   {% if whole != current %}
     {% unless forloop.first %}</div>{% endunless %}
@@ -19,3 +19,14 @@ permalink: /ratings/
   {% include review-card.html post=post %}
   {% if forloop.last %}</div>{% endif %}
 {% endfor %}
+
+{% assign dnfs = site.posts | where: "dnf", true %}
+{% if dnfs.size > 0 %}
+<h2 class="dnf-heading">📕 did not finish</h2>
+<p>Books I put down partway through. No stars, just how far I got.</p>
+<div class="grid">
+  {% for post in dnfs %}
+    {% include review-card.html post=post %}
+  {% endfor %}
+</div>
+{% endif %}

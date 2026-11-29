@@ -171,3 +171,13 @@ a.badge { text-decoration: none; color: var(--ink); }
 .hero-storygraph { border-left-color: var(--badge-storygraph); }
 .hero-fave { border-left-color: var(--heading-accent); }
 .rating-num { color: var(--muted); font-size: .9rem; margin-left: .35rem; }
+
+/* Did not finish */
+.dnf-pill {
+  display: inline-block; font-size: .8rem; font-weight: 700; letter-spacing: .03em;
+  padding: .15rem .65rem; border-radius: 999px;
+  background: var(--tint-1); color: var(--heading-accent); border: 1px dashed var(--heading-accent);
+}
+.card .dnf-pill { margin: .1rem 0 .3rem; }
+.dnf-progress { max-width: 220px; }
+.dnf-heading { font-size: 1.4rem; }

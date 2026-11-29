@@ -19,7 +19,12 @@ layout: default
         {% if page.genres %}<dt>Genre</dt><dd>{{ page.genres | join: ", " }}</dd>{% endif %}
         {% if page.started %}<dt>Read</dt><dd>{{ page.started | date: "%B %-d" }} to {{ page.finished | default: page.date | date: "%B %-d, %Y" }}</dd>{% endif %}
         {% if page.copy %}<dt>Copy</dt><dd>{{ page.copy }}</dd>{% endif %}
+        {% if page.dnf %}
+        <dt>Status</dt><dd><span class="dnf-pill">DNF</span> at {{ page.dnf_percent }}%{% if page.dnf_date %}, put down {{ page.dnf_date | date: "%B %-d, %Y" }}{% endif %}
+          <div class="progress dnf-progress" title="{{ page.dnf_percent }}% read"><span style="width: {{ page.dnf_percent }}%"></span></div></dd>
+        {% else %}
         <dt>My rating</dt><dd>{% include stars.html rating=page.rating %}<span class="rating-num">{{ page.rating }} / 5</span>{% if page.favorite %} 💚 <em>a favorite!</em>{% endif %}</dd>
+        {% endif %}
         {% if page.source %}<dt>{% if site.sources[page.source].arc %}ARC from{% else %}Logged on{% endif %}</dt><dd>{% include source-badge.html source=page.source %}</dd>{% endif %}
       </dl>
       <p class="reviewed-on">Reviewed {{ page.date | date: "%B %-d, %Y" }}</p>
@@ -37,7 +42,8 @@ layout: default
   {% assign src = site.sources[page.source] %}
   {% if src.arc %}
   <p class="disclosure">
-    🎁 Thank you to {% if page.publisher %}{{ page.publisher }} and {% endif %}{{ src.label }}
+    {% assign giver = page.arc_from | default: page.publisher %}
+    🎁 Thank you to {% if giver %}{{ giver }} and {% endif %}{{ src.label }}
     for an advance reader copy of this book. All opinions are my own!
   </p>
   {% endif %}

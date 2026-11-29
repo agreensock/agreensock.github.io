@@ -9,6 +9,11 @@ book_title: "The Book Title"
 book_author: "Author Name"
 translator: "Translator Name"      # only for translated books (optional)
 # contributors: [Name One, Name Two]  # for anthologies, instead of book_author (optional)
+# arc_from: "Author Name"           # who gave you the ARC, if not the publisher (optional)
+# For a book you didn't finish, remove "rating:" and add:
+# dnf: true
+# dnf_percent: 55
+# dnf_date: 2026-12-01
 publisher: "Publisher Name"
 pub_date: 2027-01-15            # when the book comes out
 rating: 4                       # 1 to 5, halves like 3.5 are fine
