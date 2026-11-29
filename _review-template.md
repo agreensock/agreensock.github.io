@@ -9,6 +9,10 @@ book_title: "The Book Title"
 book_author: "Author Name"
 translator: "Translator Name"      # only for translated books (optional)
 # contributors: [Name One, Name Two]  # for anthologies, instead of book_author (optional)
+# contributor: "Name"              # an editor or other contributor (optional)
+# also_source: NetGalley            # if it came through a second site too (optional)
+# own_thanks: true                  # skip the automatic thank-you if your review has its own (optional)
+# thanks: "your own thank-you"      # replaces the automatic thank-you in the green box (optional)
 # arc_from: "Author Name"           # who gave you the ARC, if not the publisher (optional)
 # For a book you didn't finish, remove "rating:" and add:
 # dnf: true

@@ -7,7 +7,7 @@ layout: default
   <p>{{ src.blurb }}</p>
 </section>
 
-{% assign list = site.posts | where: "source", page.source_key %}
+{% assign list = site.posts | where_exp: "p", "p.source == page.source_key or p.also_source == page.source_key" %}
 {% if list.size == 0 %}
   <p class="empty-state">No {{ src.label }} reviews yet, but they're on the way! ✨</p>
 {% else %}

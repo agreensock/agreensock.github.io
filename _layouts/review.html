@@ -13,6 +13,7 @@ layout: default
       <dl class="facts">
         {% if page.book_author %}<dt>Author</dt><dd>{{ page.book_author }}</dd>{% endif %}
         {% if page.contributors %}<dt>Contributors</dt><dd>{{ page.contributors | join: ", " }}</dd>{% endif %}
+        {% if page.contributor %}<dt>Contributor</dt><dd>{{ page.contributor }}</dd>{% endif %}
         {% if page.translator %}<dt>Translator</dt><dd>{{ page.translator }}</dd>{% endif %}
         {% if page.publisher %}<dt>Publisher</dt><dd>{{ page.publisher }}</dd>{% endif %}
         {% if page.pub_date %}<dt>Out</dt><dd>{{ page.pub_date | date: "%B %-d, %Y" }}</dd>{% endif %}
@@ -25,7 +26,7 @@ layout: default
         {% else %}
         <dt>My rating</dt><dd>{% include stars.html rating=page.rating %}<span class="rating-num">{{ page.rating }} / 5</span>{% if page.favorite %} 💚 <em>a favorite!</em>{% endif %}</dd>
         {% endif %}
-        {% if page.source %}<dt>{% if site.sources[page.source].arc %}ARC from{% else %}Logged on{% endif %}</dt><dd>{% include source-badge.html source=page.source %}</dd>{% endif %}
+        {% if page.source %}<dt>{% if site.sources[page.source].arc %}ARC from{% else %}Logged on{% endif %}</dt><dd>{% include source-badge.html source=page.source %}{% if page.also_source %} {% include source-badge.html source=page.also_source %}{% endif %}</dd>{% endif %}
       </dl>
       <p class="reviewed-on">Reviewed {{ page.date | date: "%B %-d, %Y" }}</p>
     </div>
@@ -40,7 +41,9 @@ layout: default
   </div>
 
   {% assign src = site.sources[page.source] %}
-  {% if src.arc %}
+  {% if page.thanks %}
+  <p class="disclosure">🎁 {{ page.thanks }}</p>
+  {% elsif src.arc and page.own_thanks != true %}
   <p class="disclosure">
     {% assign giver = page.arc_from | default: page.publisher %}
     🎁 Thank you to {% if giver %}{{ giver }} and {% endif %}{{ src.label }}

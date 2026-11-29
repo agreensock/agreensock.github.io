@@ -9,9 +9,9 @@
     <div class="card-body">
       <h2>{{ p.book_title | default: p.title }}</h2>
       {% if p.contributors %}{% assign others = p.contributors.size | minus: 1 %}<p class="by">by {{ p.contributors.first }} and {{ others }} more</p>{% endif %}
-      {% if p.book_author %}<p class="by">by {{ p.book_author }}{% if p.translator %}, translated by {{ p.translator }}{% endif %}</p>{% endif %}
+      {% if p.book_author %}<p class="by">by {{ p.book_author }}{% if p.translator %}, translated by {{ p.translator }}{% endif %}{% if p.contributor %}, with {{ p.contributor }}{% endif %}</p>{% endif %}
       {% if p.dnf %}<span class="dnf-pill" title="Did not finish">DNF at {{ p.dnf_percent }}%</span>{% else %}{% include stars.html rating=p.rating %}{% endif %}{% if p.favorite %} <span class="fave" title="One of my favorites">💚</span>{% endif %}
-      {% include source-badge.html source=p.source %}
+      {% include source-badge.html source=p.source %}{% if p.also_source %}{% include source-badge.html source=p.also_source %}{% endif %}
       {% if p.excerpt %}<p class="blurb">{{ p.excerpt | strip_html | truncatewords: 25 }}</p>{% endif %}
     </div>
   </a>
