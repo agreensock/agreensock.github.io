@@ -95,8 +95,8 @@ a:hover { color: var(--ink); }
 /* Stars and badges */
 .stars { color: var(--star); font-size: 1.15rem; letter-spacing: 2px; white-space: nowrap; }
 .stars .empty { color: var(--star-empty); }
-.stars .half {
-  background: linear-gradient(90deg, var(--star) 50%, var(--star-empty) 50%);
+.stars .half, .stars .part {
+  background: linear-gradient(90deg, var(--star) var(--fill, 50%), var(--star-empty) var(--fill, 50%));
   -webkit-background-clip: text; background-clip: text; color: transparent;
 }
 .badge {
@@ -170,3 +170,4 @@ a.badge { text-decoration: none; color: var(--ink); }
 .hero-librarything { border-left-color: var(--badge-librarything); }
 .hero-storygraph { border-left-color: var(--badge-storygraph); }
 .hero-fave { border-left-color: var(--heading-accent); }
+.rating-num { color: var(--muted); font-size: .9rem; margin-left: .35rem; }

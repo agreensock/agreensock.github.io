@@ -12,12 +12,13 @@ layout: default
       <h1>{{ page.book_title | default: page.title }}</h1>
       <dl class="facts">
         {% if page.book_author %}<dt>Author</dt><dd>{{ page.book_author }}</dd>{% endif %}
+        {% if page.translator %}<dt>Translator</dt><dd>{{ page.translator }}</dd>{% endif %}
         {% if page.publisher %}<dt>Publisher</dt><dd>{{ page.publisher }}</dd>{% endif %}
         {% if page.pub_date %}<dt>Out</dt><dd>{{ page.pub_date | date: "%B %-d, %Y" }}</dd>{% endif %}
         {% if page.genres %}<dt>Genre</dt><dd>{{ page.genres | join: ", " }}</dd>{% endif %}
         {% if page.started %}<dt>Read</dt><dd>{{ page.started | date: "%B %-d" }} to {{ page.finished | default: page.date | date: "%B %-d, %Y" }}</dd>{% endif %}
         {% if page.copy %}<dt>Copy</dt><dd>{{ page.copy }}</dd>{% endif %}
-        <dt>My rating</dt><dd>{% include stars.html rating=page.rating %}{% if page.favorite %} 💚 <em>a favorite!</em>{% endif %}</dd>
+        <dt>My rating</dt><dd>{% include stars.html rating=page.rating %}<span class="rating-num">{{ page.rating }} / 5</span>{% if page.favorite %} 💚 <em>a favorite!</em>{% endif %}</dd>
         {% if page.source %}<dt>{% if site.sources[page.source].arc %}ARC from{% else %}Logged on{% endif %}</dt><dd>{% include source-badge.html source=page.source %}</dd>{% endif %}
       </dl>
       <p class="reviewed-on">Reviewed {{ page.date | date: "%B %-d, %Y" }}</p>
