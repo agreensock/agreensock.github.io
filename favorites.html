@@ -4,7 +4,7 @@ title: Favorites
 permalink: /favorites/
 ---
 <section class="hero hero-fave">
-  <h1>My favorite reads 💖</h1>
+  <h1>my favorite reads 💚</h1>
   <p>The books I can't stop recommending to everyone I meet.</p>
 </section>
 
@@ -17,8 +17,13 @@ permalink: /favorites/
 </div>
 {% endif %}
 
-{% if site.data.favorites.size > 0 %}
-<h2>More all-time favorites</h2>
+{% assign extra = site.data.favorites | size %}
+{% if faves.size == 0 and extra == 0 %}
+  <p class="empty-state">No favorites yet, but I'm sure one is coming soon! 💚</p>
+{% endif %}
+
+{% if extra > 0 %}
+<h2>more all-time favorites</h2>
 <div class="shelf">
   {% for book in site.data.favorites %}
     {% include book-mini.html book=book %}

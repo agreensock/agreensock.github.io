@@ -9,7 +9,7 @@
     <div class="card-body">
       <h2>{{ p.book_title | default: p.title }}</h2>
       {% if p.book_author %}<p class="by">by {{ p.book_author }}</p>{% endif %}
-      {% include stars.html rating=p.rating %}{% if p.favorite %} <span class="fave" title="One of my favorites">💖</span>{% endif %}
+      {% include stars.html rating=p.rating %}{% if p.favorite %} <span class="fave" title="One of my favorites">💚</span>{% endif %}
       {% include source-badge.html source=p.source %}
       {% if p.excerpt %}<p class="blurb">{{ p.excerpt | strip_html | truncatewords: 25 }}</p>{% endif %}
     </div>

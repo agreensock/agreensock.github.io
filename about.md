@@ -3,7 +3,7 @@ layout: default
 title: About
 permalink: /about/
 ---
-# About me 🌷
+# about me 🌷
 
 Hi! I'm Ainsley (agreensock around the internet), and this is my little corner for book reviews.
 
@@ -12,7 +12,7 @@ Early Reviewers**, and I share my honest thoughts here, usually before the book 
 shelves so you can add it to your preorder list. Everything else I read gets logged
 on **StoryGraph**, and the reviews land here too.
 
-## How I rate
+## how i rate
 
 - ★★★★★ **Loved it!** I'll be pressing this into people's hands.
 - ★★★★ **Really enjoyed it.** A happy, easy recommendation.
@@ -22,7 +22,7 @@ on **StoryGraph**, and the reviews land here too.
 
 Half stars happen when a book sits right in between.
 
-## A note on ARCs
+## a note on ARCs
 
 Publishers give me free early copies in exchange for an honest review.
 That never changes my rating, and every ARC review says where the copy came from.

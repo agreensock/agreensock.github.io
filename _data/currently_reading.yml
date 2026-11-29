@@ -1,16 +1,11 @@
 # What's on your nightstand right now. Shows at the top of the home page.
-# Delete the examples and add your own. Every line except title is optional.
+# Add a book like the example below (remove the # signs). Every line except title is optional.
 #   progress: how far you are, 0 to 100
 #   source: NetGalley, LibraryThing or StoryGraph
 #   cover: an image in assets/covers/
 
-- title: "Your Current Read"
-  author: "Some Author"
-  progress: 40
-  source: NetGalley
-  note: "Loving the found family vibes so far!"
-
-- title: "Another Book"
-  author: "Another Author"
-  progress: 10
-  source: StoryGraph
+# - title: "Book Title"
+#   author: "Author Name"
+#   progress: 40
+#   source: NetGalley
+#   note: "A little thought about it so far!"

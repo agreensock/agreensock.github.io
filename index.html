@@ -3,14 +3,15 @@ layout: default
 title: Home
 ---
 <section class="hero">
-  <h1>Hi, I'm {{ site.author }}! 👋</h1>
+  <h1>hi, i'm ainsley! :)</h1>
   <p>Welcome to {{ site.title }}, my little corner for book reviews. I read ARCs from NetGalley and
   LibraryThing Early Reviewers, and track everything else on StoryGraph. Grab a cup of something warm and find your next read.</p>
 </section>
 
-{% if site.data.currently_reading.size > 0 %}
+{% assign reading = site.data.currently_reading | size %}
+{% if reading > 0 %}
 <section class="section">
-  <h2 class="section-title">📖 Currently reading</h2>
+  <h2 class="section-title">📖 currently reading</h2>
   <div class="shelf">
     {% for book in site.data.currently_reading %}
       {% include book-mini.html book=book %}
@@ -22,7 +23,7 @@ title: Home
 {% assign faves = site.posts | where: "favorite", true %}
 {% if faves.size > 0 %}
 <section class="section">
-  <h2 class="section-title">💖 Favorites <a class="see-all" href="{{ '/favorites/' | relative_url }}">see all →</a></h2>
+  <h2 class="section-title">💚 favorites <a class="see-all" href="{{ '/favorites/' | relative_url }}">see all →</a></h2>
   <div class="grid">
     {% for post in faves limit: 4 %}
       {% include review-card.html post=post %}
@@ -32,7 +33,7 @@ title: Home
 {% endif %}
 
 <section class="section">
-  <h2 class="section-title">✨ Latest reviews</h2>
+  <h2 class="section-title">✨ latest reviews</h2>
   <p class="filters">Browse by:
     {% for s in site.sources %}<a class="badge badge-{{ s[1].slug }}" href="{{ '/' | append: s[1].slug | append: '/' | relative_url }}">{{ s[1].label }}</a>{% endfor %}
   </p>
