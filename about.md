@@ -3,14 +3,11 @@ layout: default
 title: About
 permalink: /about/
 ---
-# about me 🌷
+# about me 🌿
 
-Hi! I'm Ainsley (agreensock around the internet), and this is my little corner for book reviews.
+hi i'm ainsley and these are the books i've been reading!
 
-I read a lot of advance reader copies (ARCs) from **NetGalley** and **LibraryThing
-Early Reviewers**, and I share my honest thoughts here, usually before the book hits
-shelves so you can add it to your preorder list. Everything else I read gets logged
-on **StoryGraph**, and the reviews land here too.
+I have always loved to read and have started reading ARCs too. I get these advance reader copies for free through **NetGalley** and **LibraryThing** before the books come out. I'm still reading other stuff around these ARCs and reviews will all be posted here and over on **StoryGraph**!
 
 ## how i rate
 
@@ -19,10 +16,8 @@ on **StoryGraph**, and the reviews land here too.
 - ★★★ **Liked it.** Good fun with a few bumps.
 - ★★ **Mixed feelings.** Some sparks, but it didn't quite click for me.
 - ★ **Not for me.** But every book has its reader!
-
-Half stars happen when a book sits right in between.
+{: .rating-key}
 
 ## a note on ARCs
 
-Publishers give me free early copies in exchange for an honest review.
-That never changes my rating, and every ARC review says where the copy came from.
+Publishers and Authors give me free early copies in exchange for my honest review. This does not impact my rating, and each ARC review will show where and who the copy came from.

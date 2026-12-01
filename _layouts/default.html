@@ -38,7 +38,7 @@
       <p><a href="{{ '/ratings/' | relative_url }}">Reviews by rating</a> · <a href="{{ '/feed.xml' | relative_url }}">RSS</a></p>
       <p class="links">
         {% if site.netgalley_url != "" %}<a href="{{ site.netgalley_url }}">NetGalley</a>{% endif %}
-        {% if site.librarything_url != "" %}<a href="{{ site.librarything_url }}">LibraryThing</a>{% endif %}
+        {% if site.librarything_url != "" %}<a class="lt-logo" href="{{ site.librarything_url }}"><img src="https://image.librarything.com/pics/librarything1.png" alt="LibraryThing"></a>{% endif %}
         {% if site.storygraph_url != "" %}<a href="{{ site.storygraph_url }}">StoryGraph</a>{% endif %}
       </p>
     </div>

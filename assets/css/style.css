@@ -199,3 +199,7 @@ a.badge { text-decoration: none; color: var(--ink); }
 .card .dnf-pill { margin: .1rem 0 .3rem; }
 .dnf-progress { max-width: 220px; }
 .dnf-heading { font-size: 1.4rem; }
+
+/* About page rating key: no bullet points */
+.rating-key { list-style: none; padding-left: 0; }
+.site-footer .lt-logo img { height: 1.6em; vertical-align: middle; }
