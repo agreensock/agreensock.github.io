@@ -156,7 +156,7 @@ a.badge { text-decoration: none; color: var(--ink); }
 .badge-storygraph { background: var(--badge-storygraph); }
 .fave { font-size: 1rem; }
 
-.shelf { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 1.25rem; }
+.shelf { display: grid; grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)); gap: 1.25rem; }
 .mini { background: var(--paper); border-radius: var(--radius); box-shadow: var(--shadow); padding: .75rem; }
 .mini .cover { border-radius: 10px; }
 .mini .cover.placeholder { font-size: 1rem; padding: 1rem; }
@@ -176,6 +176,9 @@ a.badge { text-decoration: none; color: var(--ink); }
 .progress-pill { background: var(--progress-bg); color: #5f3d99; }
 .card .tag-manga { margin-bottom: .35rem; }
 .review .tag-manga { font-size: .85rem; margin-bottom: .5rem; }
+.mini .pct { margin: .35rem 0 0; }
+.mini .pct .badge { margin-left: .3rem; font-size: .7rem; }
+.mini .started { white-space: nowrap; }
 .mini-meta { margin: .35rem 0 0; font-size: .85rem; color: var(--ink); }
 .mini-meta .badge { margin-left: .2rem; font-size: .7rem; }
 .badge-other { background: var(--tint-2); }

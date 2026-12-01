@@ -7,11 +7,11 @@
     <div class="cover placeholder"><span>{{ b.title }}</span></div>
   {% endif %}
   {% if b.review %}</a>{% endif %}
-  {% if b.manga or b.progress %}<p class="tags">{% if b.manga %}<span class="tag-manga">manga</span>{% endif %}{% if b.progress %}<span class="progress-pill">{{ b.progress }}%</span>{% endif %}</p>{% endif %}
+  {% if b.manga %}<p class="tags"><span class="tag-manga">manga</span></p>{% endif %}
   <p class="mini-title">{{ b.title }}</p>
   {% if b.author %}<p class="by">by {{ b.author }}</p>{% endif %}
-  {% if b.progress %}<div class="progress" title="{{ b.progress }}% read"><span style="width: {{ b.progress }}%"></span></div>{% endif %}
-  {% if b.format or b.source %}<p class="mini-meta">{{ b.format }}{% if b.source %}{% assign s = site.sources[b.source] %}{% if s %} <a class="badge badge-{{ s.slug }}" href="{{ '/' | append: s.slug | append: '/' | relative_url }}">{{ b.source }}</a>{% else %} <span class="badge badge-other">{{ b.source }}</span>{% endif %}{% endif %}</p>{% endif %}
-  {% if b.length or b.started %}<p class="by">{{ b.length }}{% if b.length and b.started %} · {% endif %}{% if b.started %}started {{ b.started | date: "%b %-d" }}{% endif %}</p>{% endif %}
+  {% if b.progress %}<div class="progress" title="{{ b.progress }}% read"><span style="width: {{ b.progress }}%"></span></div><p class="pct"><span class="progress-pill">{{ b.progress }}%</span>{% if b.source %}{% assign s = site.sources[b.source] %}{% if s %} <a class="badge badge-{{ s.slug }}" href="{{ '/' | append: s.slug | append: '/' | relative_url }}">{{ b.source }}</a>{% else %} <span class="badge badge-other">{{ b.source }}</span>{% endif %}{% endif %}</p>{% endif %}
+  {% if b.format or b.length %}<p class="mini-meta">{{ b.format | downcase }}{% if b.format and b.length %} · {% endif %}{{ b.length }}</p>{% endif %}
+  {% if b.started %}{% assign d = b.started | date: "%-d" | plus: 0 %}{% assign d100 = d | modulo: 100 %}{% assign d10 = d | modulo: 10 %}{% if d100 >= 11 and d100 <= 13 %}{% assign sfx = "th" %}{% elsif d10 == 1 %}{% assign sfx = "st" %}{% elsif d10 == 2 %}{% assign sfx = "nd" %}{% elsif d10 == 3 %}{% assign sfx = "rd" %}{% else %}{% assign sfx = "th" %}{% endif %}<p class="by started">started {{ b.started | date: "%B" }} {{ d }}{{ sfx }}</p>{% endif %}
   {% if b.note %}<p class="note">{{ b.note }}</p>{% endif %}
 </div>
