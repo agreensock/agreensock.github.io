@@ -42,6 +42,7 @@ sources:
     blurb: Advance reader copies I requested on NetGalley.
   LibraryThing:
     label: LibraryThing Early Reviewers
+    short: LibraryThing   # shorter name used on the little tags
     slug: librarything
     arc: true
     blurb: Books I won through the LibraryThing Early Reviewers program.

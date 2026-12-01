@@ -35,7 +35,7 @@ title: Home
 <section class="section">
   <h2 class="section-title">✨ latest reviews</h2>
   <p class="filters">Browse by:
-    {% for s in site.sources %}<a class="badge badge-{{ s[1].slug }}" href="{{ '/' | append: s[1].slug | append: '/' | relative_url }}">{{ s[1].label }}</a>{% endfor %}
+    {% for s in site.sources %}<a class="badge badge-{{ s[1].slug }}" href="{{ '/' | append: s[1].slug | append: '/' | relative_url }}">{{ s[1].short | default: s[1].label }}</a>{% endfor %}
   </p>
   {% if site.posts.size == 0 %}
     <p class="empty-state">No reviews yet, but the first one is coming soon! ✨</p>

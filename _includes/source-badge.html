@@ -1,1 +1,1 @@
-{% if include.source %}{% assign s = site.sources[include.source] %}<a class="badge badge-{{ s.slug | default: 'other' }}" href="{{ '/' | append: s.slug | append: '/' | relative_url }}">{{ s.label | default: include.source }}{% if s.arc %} ARC{% endif %}</a>{% endif %}
+{% if include.source %}{% assign s = site.sources[include.source] %}<a class="badge badge-{{ s.slug | default: 'other' }}" href="{{ '/' | append: s.slug | append: '/' | relative_url }}">{{ s.short | default: s.label | default: include.source }}{% if s.arc %} ARC{% endif %}</a>{% endif %}
