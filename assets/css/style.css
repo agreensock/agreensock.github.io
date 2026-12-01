@@ -164,12 +164,27 @@ a.badge { text-decoration: none; color: var(--ink); }
 .mini .by { margin: .1rem 0 0; color: var(--muted); font-size: .85rem; }
 .mini .note { font-size: .85rem; margin: .4rem 0 0; font-style: italic; }
 .progress { background: var(--star-empty); border-radius: 999px; height: 8px; margin-top: .5rem; overflow: hidden; }
-.progress span { display: block; height: 100%; background: linear-gradient(90deg, var(--header-2), var(--star)); border-radius: 999px; }
+.progress span { display: block; height: 100%; background: linear-gradient(90deg, var(--progress-2), var(--progress-1)); border-radius: 999px; }
+
+/* Current reads: purple progress bubble, blue manga tag */
+:root { --progress-1: #8e6cc0; --progress-2: #b9a0e0; --progress-bg: #e1d2f5; --manga: #d6e6f7; --manga-ink: #2f5d8a; }
+.mini .tags { margin: .55rem 0 0; display: flex; gap: .35rem; flex-wrap: wrap; }
+.tag-manga, .progress-pill {
+  display: inline-block; font-size: .72rem; font-weight: 700; padding: .1rem .6rem; border-radius: 999px; line-height: 1.5;
+}
+.tag-manga { background: var(--manga); color: var(--manga-ink); }
+.progress-pill { background: var(--progress-bg); color: #5f3d99; }
+.card .tag-manga { margin-bottom: .35rem; }
+.review .tag-manga { font-size: .85rem; margin-bottom: .5rem; }
+.mini-meta { margin: .35rem 0 0; font-size: .85rem; color: var(--ink); }
+.mini-meta .badge { margin-left: .2rem; font-size: .7rem; }
+.badge-other { background: var(--tint-2); }
 
 .hero-netgalley { border-left-color: var(--badge-netgalley); }
 .hero-librarything { border-left-color: var(--badge-librarything); }
 .hero-storygraph { border-left-color: var(--badge-storygraph); }
 .hero-fave { border-left-color: var(--heading-accent); }
+
 .rating-num { color: var(--muted); font-size: .9rem; margin-left: .35rem; }
 
 /* Did not finish */

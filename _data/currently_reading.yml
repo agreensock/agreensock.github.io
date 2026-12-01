@@ -1,11 +1,47 @@
-# What's on your nightstand right now. Shows at the top of the home page.
+# What's on your nightstand right now. Shows under "current reads" on the home page.
 # Add a book like the example below (remove the # signs). Every line except title is optional.
-#   progress: how far you are, 0 to 100
-#   source: NetGalley, LibraryThing or StoryGraph
+#   format: Ebook, Audiobook, Paperback, Hardcover...
+#   source: where it's from (NetGalley, LibraryThing, StoryGraph, Libby, Library...)
+#   started: the date you started, as YYYY-MM-DD
+#   length: "336 pages" or "10 hours"
+#   progress: how far you are, 0 to 100 (shows as a purple bar and bubble)
+#   manga: true   adds a blue "manga" tag
 #   cover: an image in assets/covers/
+#   note: a little thought about it so far
 
 # - title: "Book Title"
 #   author: "Author Name"
-#   progress: 40
+#   format: Ebook
 #   source: NetGalley
+#   started: 2026-12-01
+#   length: "300 pages"
+#   progress: 40
+#   manga: true
 #   note: "A little thought about it so far!"
+
+- title: "Greedy"
+  cover: /assets/covers/greedy.jpg
+  author: "Callie Kazumi"
+  format: Audiobook
+  source: Libby
+  started: 2026-11-28
+  length: "10 hours"
+  progress: 70
+
+- title: "Little Creature"
+  cover: /assets/covers/little-creature.jpg
+  author: "Maria Bastaros"
+  format: Ebook
+  source: NetGalley
+  started: 2026-11-12
+  length: "336 pages"
+  progress: 20
+
+- title: "The Antimatter Man"
+  cover: /assets/covers/the-antimatter-man.jpg
+  author: "Lawson Ray"
+  format: Ebook
+  source: LibraryThing
+  started: 2026-11-12
+  length: "375 pages"
+  progress: 82

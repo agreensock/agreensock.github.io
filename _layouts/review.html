@@ -9,6 +9,7 @@ layout: default
       <div class="cover big placeholder"><span>{{ page.book_title | default: page.title }}</span></div>
     {% endif %}
     <div>
+      {% if page.manga %}<span class="tag-manga">manga</span>{% endif %}
       <h1>{{ page.book_title | default: page.title }}</h1>
       <dl class="facts">
         {% if page.book_author %}<dt>Author</dt><dd>{{ page.book_author }}</dd>{% endif %}
