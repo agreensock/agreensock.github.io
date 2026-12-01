@@ -177,7 +177,7 @@ a.badge { text-decoration: none; color: var(--ink); }
 .card .tag-manga { margin-bottom: .35rem; }
 .review .tag-manga { font-size: .85rem; margin-bottom: .5rem; }
 .mini .pct { margin: .35rem 0 0; }
-.mini .pct .badge { margin-left: .3rem; font-size: .7rem; }
+.mini .pct .badge { margin-left: 0; font-size: .7rem; }
 .mini .started { white-space: nowrap; }
 .mini-meta { margin: .35rem 0 0; font-size: .85rem; color: var(--ink); }
 .mini-meta .badge { margin-left: .2rem; font-size: .7rem; }
