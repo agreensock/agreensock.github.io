@@ -19,29 +19,14 @@
 #   manga: true
 #   note: "A little thought about it so far!"
 
-- title: "Greedy"
-  cover: /assets/covers/greedy.jpg
-  author: "Callie Kazumi"
-  format: Audiobook
-  source: Libby
-  started: 2026-11-28
-  length: "10 hours"
-  progress: 70
-
 - title: "Little Creature"
   cover: /assets/covers/little-creature.jpg
   author: "Maria Bastaros"
-  format: Ebook
   source: NetGalley
-  started: 2026-11-12
-  length: "336 pages"
   progress: 20
 
 - title: "The Antimatter Man"
   cover: /assets/covers/the-antimatter-man.jpg
   author: "Lawson Ray"
-  format: Ebook
   source: LibraryThing
-  started: 2026-11-12
-  length: "375 pages"
   progress: 82
