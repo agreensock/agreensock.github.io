@@ -166,16 +166,17 @@ a.badge { text-decoration: none; color: var(--ink); }
 .progress { background: var(--star-empty); border-radius: 999px; height: 8px; margin-top: .5rem; overflow: hidden; }
 .progress span { display: block; height: 100%; background: linear-gradient(90deg, var(--progress-2), var(--progress-1)); border-radius: 999px; }
 
-/* Current reads: purple progress bubble, blue manga tag */
-:root { --progress-1: #8e6cc0; --progress-2: #b9a0e0; --progress-bg: #e1d2f5; --manga: #d6e6f7; --manga-ink: #2f5d8a; }
+/* Current reads: purple progress bubble, blue manga tag, peach graphic novel tag */
+:root { --progress-1: #8e6cc0; --progress-2: #b9a0e0; --progress-bg: #e1d2f5; --manga: #d6e6f7; --manga-ink: #2f5d8a; --graphic: #fbe0d2; --graphic-ink: #9a4a24; }
 .mini .tags { margin: .55rem 0 0; display: flex; gap: .35rem; flex-wrap: wrap; }
-.tag-manga, .progress-pill {
+.tag-manga, .tag-graphic, .progress-pill {
   display: inline-block; font-size: .72rem; font-weight: 700; padding: .1rem .6rem; border-radius: 999px; line-height: 1.5;
 }
 .tag-manga { background: var(--manga); color: var(--manga-ink); }
+.tag-graphic { background: var(--graphic); color: var(--graphic-ink); }
 .progress-pill { background: var(--progress-bg); color: #5f3d99; }
-.card .tag-manga { margin-bottom: .35rem; }
-.review .tag-manga { font-size: .85rem; margin-bottom: .5rem; }
+.card .tag-manga, .card .tag-graphic { margin-bottom: .35rem; }
+.review .tag-manga, .review .tag-graphic { font-size: .85rem; margin-bottom: .5rem; }
 .mini .pct { margin: .35rem 0 0; }
 .mini .pct .badge { margin-left: 0; font-size: .7rem; }
 .mini .started { white-space: nowrap; }

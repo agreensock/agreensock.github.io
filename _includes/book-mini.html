@@ -7,7 +7,7 @@
     <div class="cover placeholder"><span>{{ b.title }}</span></div>
   {% endif %}
   {% if b.review %}</a>{% endif %}
-  {% if b.manga %}<p class="tags"><span class="tag-manga">manga</span></p>{% endif %}
+  {% if b.manga or b.graphic_novel %}<p class="tags">{% if b.manga %}<span class="tag-manga">manga</span>{% endif %}{% if b.graphic_novel %}<span class="tag-graphic">graphic novel</span>{% endif %}</p>{% endif %}
   <p class="mini-title">{{ b.title }}</p>
   {% if b.author %}<p class="by">by {{ b.author }}</p>{% endif %}
   {% if b.source %}<p class="pct">{% if true %}{% assign s = site.sources[b.source] %}{% if s %} <a class="badge badge-{{ s.slug }}" href="{{ '/' | append: s.slug | append: '/' | relative_url }}">{{ b.source }}</a>{% else %} <span class="badge badge-other">{{ b.source }}</span>{% endif %}{% endif %}</p>{% endif %}

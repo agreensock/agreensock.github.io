@@ -7,7 +7,7 @@
       <div class="cover placeholder"><span>{{ p.book_title | default: p.title }}</span></div>
     {% endif %}
     <div class="card-body">
-      {% if p.manga %}<span class="tag-manga">manga</span>{% endif %}
+      {% if p.manga %}<span class="tag-manga">manga</span>{% endif %}{% if p.graphic_novel %}<span class="tag-graphic">graphic novel</span>{% endif %}
       <h2>{{ p.book_title | default: p.title }}</h2>
       {% if p.contributors %}{% assign others = p.contributors.size | minus: 1 %}<p class="by">by {{ p.contributors.first }} and {{ others }} more</p>{% endif %}
       {% if p.book_author %}<p class="by">by {{ p.book_author }}{% if p.translator %}, translated by {{ p.translator }}{% endif %}{% if p.contributor %}, with {{ p.contributor }}{% endif %}</p>{% endif %}

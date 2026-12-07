@@ -6,6 +6,7 @@
 #   length: "336 pages" or "10 hours"
 #   progress: how far you are, 0 to 100 (not shown on the site right now)
 #   manga: true   adds a blue "manga" tag
+#   graphic_novel: true   adds a peach "graphic novel" tag (comics too)
 #   cover: an image in assets/covers/
 #   note: a little thought about it so far
 
@@ -24,3 +25,14 @@
   author: "Maria Bastaros"
   source: NetGalley
   progress: 20
+
+- title: "Words of Radiance"
+  cover: /assets/covers/words-of-radiance.jpg
+  author: "Brandon Sanderson"
+  source: StoryGraph
+
+- title: "Neighborhood Watch"
+  cover: /assets/covers/neighborhood-watch.jpg
+  author: "Sarah Gailey"
+  source: NetGalley
+  graphic_novel: true

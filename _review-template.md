@@ -24,6 +24,7 @@ rating: 4                       # 1 to 5, halves like 3.5 are fine
 source: NetGalley               # NetGalley, LibraryThing or StoryGraph
 favorite: false                 # true puts it on your Favorites page
 manga: false                    # true adds a blue "manga" tag
+graphic_novel: false            # true adds a peach "graphic novel" tag (comics too)
 started: 2026-12-01             # day you started reading (optional)
 finished: 2026-12-05            # day you finished (optional)
 copy: "Library copy"            # e.g. Library copy, ARC, My own copy (optional)
