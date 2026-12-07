@@ -30,9 +30,3 @@
   cover: /assets/covers/words-of-radiance.jpg
   author: "Brandon Sanderson"
   source: StoryGraph
-
-- title: "Neighborhood Watch"
-  cover: /assets/covers/neighborhood-watch.jpg
-  author: "Sarah Gailey"
-  source: NetGalley
-  graphic_novel: true
