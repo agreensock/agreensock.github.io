@@ -1,0 +1,5 @@
+{% comment %}
+  Sorts every review by the day you finished it (or put it down, for DNFs),
+  newest first. Reviews without a read date use the day they were posted.
+  Leaves the result in read_sorted_keys; each key ends with "~" and the post's URL.
+{% endcomment %}{% assign read_keys = "" %}{% for p in site.posts %}{% assign read_day = p.finished | default: p.dnf_date | default: p.date %}{% assign k1 = read_day | date: "%Y-%m-%d" %}{% assign k2 = p.date | date: "%Y%m%d%H%M%S" %}{% capture read_keys %}{{ read_keys }}{{ k1 }}~{{ k2 }}~{{ p.url }}|{% endcapture %}{% endfor %}{% assign read_sorted_keys = read_keys | split: "|" | sort | reverse %}

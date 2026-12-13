@@ -32,17 +32,21 @@ title: Home
 {% endif %}
 
 <section class="section">
-  <h2 class="section-title">✨ latest reviews</h2>
+  <h2 class="section-title">✨ latest reviews <a class="see-all" href="{{ '/reviews/' | relative_url }}">see all →</a></h2>
   <p class="filters">Browse by:
     {% for s in site.sources %}<a class="badge badge-{{ s[1].slug }}" href="{{ '/' | append: s[1].slug | append: '/' | relative_url }}">{{ s[1].short | default: s[1].label }}</a>{% endfor %}
   </p>
   {% if site.posts.size == 0 %}
     <p class="empty-state">No reviews yet, but the first one is coming soon! ✨</p>
   {% else %}
+  {% include posts-by-read-date.html %}
   <div class="grid">
-    {% for post in site.posts %}
+    {% for key in read_sorted_keys limit: 4 %}
+      {% assign url = key | split: "~" | last %}
+      {% assign post = site.posts | where: "url", url | first %}
       {% include review-card.html post=post %}
     {% endfor %}
   </div>
+  <p class="more"><a class="button" href="{{ '/reviews/' | relative_url }}">see all {{ site.posts.size }} reviews →</a></p>
   {% endif %}
 </section>

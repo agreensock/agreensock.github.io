@@ -1,0 +1,22 @@
+---
+layout: default
+title: All reviews
+permalink: /reviews/
+---
+<section class="hero">
+  <h1>all reviews</h1>
+  <p>every book I've reviewed, newest reads first.</p>
+</section>
+
+<p class="filters">Browse by:
+  {% for s in site.sources %}<a class="badge badge-{{ s[1].slug }}" href="{{ '/' | append: s[1].slug | append: '/' | relative_url }}">{{ s[1].short | default: s[1].label }}</a>{% endfor %}
+</p>
+
+{% include posts-by-read-date.html %}
+<div class="grid">
+  {% for key in read_sorted_keys %}
+    {% assign url = key | split: "~" | last %}
+    {% assign post = site.posts | where: "url", url | first %}
+    {% include review-card.html post=post %}
+  {% endfor %}
+</div>

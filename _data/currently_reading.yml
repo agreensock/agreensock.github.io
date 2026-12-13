@@ -20,13 +20,13 @@
 #   manga: true
 #   note: "A little thought about it so far!"
 
-- title: "Little Creature"
-  cover: /assets/covers/little-creature.jpg
-  author: "Maria Bastaros"
+- title: "The Samurai Detectives"
+  cover: /assets/covers/the-samurai-detectives.jpg
+  author: "Shōtarō Ikenami"
   source: NetGalley
-  progress: 20
 
 - title: "Words of Radiance"
   cover: /assets/covers/words-of-radiance.jpg
   author: "Brandon Sanderson"
   source: StoryGraph
+  progress: 29
