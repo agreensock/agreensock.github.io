@@ -2,6 +2,7 @@
 title: "Review: The AGI Chronicles: The Inside Story of the Race to Create an Artificial Superintelligence"
 book_title: "The AGI Chronicles: The Inside Story of the Race to Create an Artificial Superintelligence"
 book_author: "Kevin Roose"
+rating: 3
 source: StoryGraph
 started: 2026-10-15
 finished: 2026-10-25

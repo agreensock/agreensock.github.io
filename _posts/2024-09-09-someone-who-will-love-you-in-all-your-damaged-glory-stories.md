@@ -9,4 +9,21 @@ finished: 2024-09-09
 cover: /assets/covers/someone-who-will-love-you-in-all-your-damaged-glory-stories.jpg
 ---
 
-salted circus cashews - 4.75short stories - 5a most blessed - 5missed connection - 4the serial monogamist’s guide - 4we men of science - 4lies we told - 4.5these are facts - 5lunch - 4rufus - 5rules for taboo - 5up-and-comers - 5move across the country - 5you want to know - 4.75the poem - 4.75the average of all - 5more of the you - 5we will be close - 5
+salted circus cashews - 4.75  
+short stories - 5  
+a most blessed - 5  
+missed connection - 4  
+the serial monogamist’s guide - 4  
+we men of science - 4  
+lies we told - 4.5  
+these are facts - 5  
+lunch - 4  
+rufus - 5  
+rules for taboo - 5  
+up-and-comers - 5  
+move across the country - 5  
+you want to know - 4.75  
+the poem - 4.75  
+the average of all - 5  
+more of the you - 5  
+we will be close - 5
